@@ -16,5 +16,24 @@ namespace ControlNotas
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            LimpiarControles();
+        }
+
+        private void LimpiarControles()
+        {
+            txtalumno.Clear();
+            txtmateria1.Clear();
+            txtmateria2.Clear();
+            txtmateria3.Clear();
+            txtmateria4.Clear();
+        }
     }
 }
