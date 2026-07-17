@@ -11,8 +11,10 @@ using System.Windows.Forms;
 
 namespace ControlNotas
 {
+    
     public partial class Form1 : Form
     {
+        Promedio NuevoCalculo = new Promedio();
         public Form1()
         {
             InitializeComponent();
@@ -41,6 +43,7 @@ namespace ControlNotas
         private void button1_Click(object sender, EventArgs e)
         {
             ValidarCampos();
+
         }
 
         private void ValidarCampos()
@@ -153,6 +156,24 @@ namespace ControlNotas
                 errorProvider1.Clear();
             }
             #endregion
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            LimpiarControles();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            DialogResult r = MessageBox.Show ("Deseas salir del sistema","Exit",MessageBoxButtons.YesNo);
+            if (r == DialogResult.Yes)
+            {
+                this.Close();
+            }
+            else
+            {
+                LimpiarControles ();
+            } 
         }
     }
 }
