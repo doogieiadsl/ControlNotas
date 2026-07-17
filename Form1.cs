@@ -14,7 +14,11 @@ namespace ControlNotas
     
     public partial class Form1 : Form
     {
-        Promedio NuevoCalculo = new Promedio();
+        double materia1;
+        double materia2;
+        double materia3;
+        double materia4;
+        Promedio ObjNuevoCalculo = new Promedio();
         public Form1()
         {
             InitializeComponent();
@@ -43,7 +47,13 @@ namespace ControlNotas
         private void button1_Click(object sender, EventArgs e)
         {
             ValidarCampos();
-
+            ObjNuevoCalculo._Materia1 = materia1;
+            ObjNuevoCalculo._Materia2 = materia2;
+            ObjNuevoCalculo._Materia3 = materia3;
+            ObjNuevoCalculo._Materia4 = materia4;
+            lblpromedio.Text = ObjNuevoCalculo.ClaculaPromedio().ToString();
+            lblnotabaja.Text = ObjNuevoCalculo.CalculaNotaBaja().ToString();
+            lblcondicion.Text = ObjNuevoCalculo.Condicion();
         }
 
         private void ValidarCampos()
@@ -79,7 +89,7 @@ namespace ControlNotas
                 errorProvider1.SetError(txtmateria1, "El campo Materia 1 solo admite caracteres numericos");
                 return;
             }
-            double materia1 = double.Parse(txtmateria1.Text);
+            materia1 = double.Parse(txtmateria1.Text);
             if (materia1 > 10)
             {
                 errorProvider1.SetError(txtmateria1, "El valor de Materia 1 no puede ser mayor a 10");
@@ -101,7 +111,7 @@ namespace ControlNotas
                 errorProvider1.SetError(txtmateria2, "El campo Materia 2 solo admite caracteres numericos");
                 return;
             }
-            double materia2 = double.Parse(txtmateria2.Text);
+            materia2 = double.Parse(txtmateria2.Text);
             if (materia2 > 10)
             {
                 errorProvider1.SetError(txtmateria2, "El valor de Materia 2 no puede ser mayor a 10");
@@ -123,7 +133,7 @@ namespace ControlNotas
                 errorProvider1.SetError(txtmateria3, "El campo Materia 3 solo admite caracteres numericos");
                 return;
             }
-            double materia3 = double.Parse(txtmateria3.Text);
+            materia3 = double.Parse(txtmateria3.Text);
             if (materia3 > 10)
             {
                 errorProvider1.SetError(txtmateria3, "El valor de Materia 3 no puede ser mayor a 10");
@@ -145,7 +155,7 @@ namespace ControlNotas
                 errorProvider1.SetError(txtmateria4, "El campo Materia 4 solo admite caracteres numericos");
                 return;
             }
-            double materia4 = double.Parse(txtmateria4.Text);
+            materia4 = double.Parse(txtmateria4.Text);
             if (materia4 > 10)
             {
                 errorProvider1.SetError(txtmateria4, "El valor de Materia 4 no puede ser mayor a 10");

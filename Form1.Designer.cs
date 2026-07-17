@@ -31,9 +31,9 @@
             this.components = new System.ComponentModel.Container();
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label12 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
+            this.lblcondicion = new System.Windows.Forms.Label();
+            this.lblnotabaja = new System.Windows.Forms.Label();
+            this.lblpromedio = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
@@ -68,9 +68,9 @@
             // 
             // groupBox1
             // 
-            this.groupBox1.Controls.Add(this.label12);
-            this.groupBox1.Controls.Add(this.label11);
-            this.groupBox1.Controls.Add(this.label10);
+            this.groupBox1.Controls.Add(this.lblcondicion);
+            this.groupBox1.Controls.Add(this.lblnotabaja);
+            this.groupBox1.Controls.Add(this.lblpromedio);
             this.groupBox1.Controls.Add(this.label9);
             this.groupBox1.Controls.Add(this.label8);
             this.groupBox1.Controls.Add(this.label7);
@@ -95,32 +95,35 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Matricula Alumno";
             // 
-            // label12
+            // lblcondicion
             // 
-            this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(266, 196);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(75, 14);
-            this.label12.TabIndex = 18;
-            this.label12.Text = "lblcondicion";
+            this.lblcondicion.AutoSize = true;
+            this.lblcondicion.Location = new System.Drawing.Point(266, 196);
+            this.lblcondicion.Name = "lblcondicion";
+            this.lblcondicion.Size = new System.Drawing.Size(75, 14);
+            this.lblcondicion.TabIndex = 18;
+            this.lblcondicion.Text = "lblcondicion";
+            this.lblcondicion.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label11
+            // lblnotabaja
             // 
-            this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(270, 167);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(71, 14);
-            this.label11.TabIndex = 17;
-            this.label11.Text = "lblnotabaja";
+            this.lblnotabaja.AutoSize = true;
+            this.lblnotabaja.Location = new System.Drawing.Point(270, 167);
+            this.lblnotabaja.Name = "lblnotabaja";
+            this.lblnotabaja.Size = new System.Drawing.Size(71, 14);
+            this.lblnotabaja.TabIndex = 17;
+            this.lblnotabaja.Text = "lblnotabaja";
+            this.lblnotabaja.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label10
+            // lblpromedio
             // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(288, 138);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(53, 14);
-            this.label10.TabIndex = 16;
-            this.label10.Text = "lblnotas";
+            this.lblpromedio.AutoSize = true;
+            this.lblpromedio.Location = new System.Drawing.Point(288, 138);
+            this.lblpromedio.Name = "lblpromedio";
+            this.lblpromedio.Size = new System.Drawing.Size(53, 14);
+            this.lblpromedio.TabIndex = 16;
+            this.lblpromedio.Text = "lblnotas";
+            this.lblpromedio.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // label9
             // 
@@ -302,9 +305,9 @@
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label lblcondicion;
+        private System.Windows.Forms.Label lblnotabaja;
+        private System.Windows.Forms.Label lblpromedio;
         private System.Windows.Forms.ErrorProvider errorProvider1;
     }
 }
